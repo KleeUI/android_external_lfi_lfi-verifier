@@ -1,0 +1,17 @@
+name: "lfi-verifier"
+description:
+  "This produces the liblfiv.a library, along with a lfi-verify tool that can "
+  "be used on ELF binaries."
+
+third_party {
+  homepage: "https://github.com/lfi-project/lfi-verifier"
+  identifier {
+    type: "Git"
+    value: "https://github.com/lfi-project/lfi-verifier"
+    primary_source: true
+    version: "f16a86194ea9e165aea081263044ea486a9ea206"
+  }
+  version: "f16a86194ea9e165aea081263044ea486a9ea206"
+  last_upgrade_date { year: 2026 month: 2 day: 3 }
+  license_type: NOTICE
+}
