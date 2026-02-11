@@ -33,6 +33,10 @@ cc_library {
     visibility: [
         "//external/lfi:__subpackages__",
     ],
+    min_sdk_version: "apex_inherit",
+    apex_available: [
+        "com.android.media.swcodec",
+    ],
 }
 
 cc_binary_host {
@@ -41,15 +45,8 @@ cc_binary_host {
     static_libs: [
         "lfi-verifier",
     ],
-    arch: {
-        arm64: {
-            cflags: ["-DARCH_ARM64"],
-        },
-        x86_64: {
-            cflags: ["-DARCH_X64"],
-        },
-    },
-    visibility: [
-        "//external/lfi:__subpackages__",
+    cflags: [
+        "-DARCH_ARM64",
+        "-DARCH_X64",
     ],
 }
