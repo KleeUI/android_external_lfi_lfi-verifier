@@ -1,17 +1,21 @@
-name: "lfi-verifier"
-description:
-  "This produces the liblfiv.a library, along with a lfi-verify tool that can "
-  "be used on ELF binaries."
+# This project was upgraded with external_updater.
+# Usage: tools/external_updater/updater.sh update external/lfi/lfi-verifier
+# For more info, check https://cs.android.com/android/platform/superproject/main/+/main:tools/external_updater/README.md
 
+name: "lfi-verifier"
+description: "This produces the liblfiv.a library, along with a lfi-verify tool that can be used on ELF binaries."
 third_party {
+  license_type: NOTICE
+  last_upgrade_date {
+    year: 2026
+    month: 2
+    day: 12
+  }
   homepage: "https://github.com/lfi-project/lfi-verifier"
   identifier {
     type: "Git"
     value: "https://github.com/lfi-project/lfi-verifier"
+    version: "e760a0d516a4a8944bb6119b34b970aa024a9fc6"
     primary_source: true
-    version: "f16a86194ea9e165aea081263044ea486a9ea206"
   }
-  version: "f16a86194ea9e165aea081263044ea486a9ea206"
-  last_upgrade_date { year: 2026 month: 2 day: 3 }
-  license_type: NOTICE
 }
