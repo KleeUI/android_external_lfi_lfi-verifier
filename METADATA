@@ -8,14 +8,14 @@ third_party {
   license_type: NOTICE
   last_upgrade_date {
     year: 2026
-    month: 2
+    month: 3
     day: 12
   }
   homepage: "https://github.com/lfi-project/lfi-verifier"
   identifier {
     type: "Git"
     value: "https://github.com/lfi-project/lfi-verifier"
-    version: "e760a0d516a4a8944bb6119b34b970aa024a9fc6"
+    version: "677cbf1aa9c778f1f27ef4b17cf5704dc086b2c8"
     primary_source: true
   }
 }
